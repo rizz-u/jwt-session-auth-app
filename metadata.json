@@ -1,0 +1,6 @@
+{
+  "name": "JWT Session Auth App",
+  "description": "A full-stack application demonstrating JWT-based authentication with session storage and protected routes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

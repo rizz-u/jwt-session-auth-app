@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Roboto", "Helvetica", "Arial", sans-serif;
+  
+  --color-brand-sidebar: #1a202c;
+  --color-brand-sidebar-active: #2d3748;
+  --color-brand-bg: #f4f7f9;
+  --color-brand-primary: #3182ce;
+  --color-brand-text: #2d3748;
+  --color-brand-muted: #718096;
+  --color-brand-border: #e2e8f0;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-brand-text;
+  }
+}
